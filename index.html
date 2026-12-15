@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tejas J | Software Developer & Data Analyst</title>
+<!-- SEO: edit these after deploying -->
+<meta name="description" content="Portfolio of Tejas J, a CSE (AI & ML) graduate from Bengaluru: Python and Flask developer and data analyst.">
+<meta name="theme-color" content="#0A0A0F">
+<meta property="og:title" content="Tejas J | Software Developer & Data Analyst">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<header class="nav">
+  <a href="#home" class="logo" aria-label="Tejas J, home">TJ</a>
+  <button class="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+  <nav id="menu" aria-label="Main">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+    <a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="mono">Open to entry-level roles</p>
+      <h1>Hi, I’m Tejas J</h1>
+      <p class="tagline"><span id="type"></span><span class="caret" aria-hidden="true"></span></p>
+      <p class="lead">A Computer Science and Engineering (AI &amp; ML) graduate from Bengaluru. I build Python web apps with Flask and turn data into clear, useful insights.</p>
+      <div class="actions"><a class="btn primary" href="#projects">View my work</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+    </div>
+    <div class="avatar ring"><img src="./maindp.jpeg" alt="Portrait of Tejas J" width="400" height="400"></div>
+  </div>
+  <a href="#about" class="scroll" aria-label="Scroll to About"><span></span></a>
+</section>
+
+<section id="about" class="sec">
+  <div class="wrap about-grid">
+    <div class="avatar soft reveal"><img src="./smiling.jpeg" alt="Tejas J" loading="lazy" width="400" height="400"></div>
+    <div class="reveal">
+      <h2>About me</h2>
+      <p>Developer by training, analyst by curiosity. I’m a fresher with hands-on project experience building Python web applications with Flask and integrating machine learning models, from recommendation systems to weather forecasting and multimodal AI.</p>
+      <p>I also enjoy working with structured data: preparing it, analysing it in SQL, Excel and Power BI, and turning it into reports that support business decisions.</p>
+      <p>I’m looking for an entry-level role as a Software Developer, Python Developer, Data Analyst or Business Analyst.</p>
+      <div class="facts">
+        <div class="card"><span class="mono">Based in</span><br>Bengaluru, India</div>
+        <div class="card"><span class="mono">Degree</span><br>B.E. Computer Science &amp; Engineering (AI &amp; ML), 2026</div>
+        <div class="card"><span class="mono">Experience</span><br>Data Science Intern, Jan – May 2026</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="sec alt">
+  <div class="wrap">
+    <h2 class="reveal">Skills</h2>
+    <p class="reveal" style="margin:-.8rem 0 2rem">The tools I use to build applications and analyse data.</p>
+    <div class="grid3">
+      <article class="card reveal"><span class="ico mono">{ }</span><h3>Programming</h3><ul class="tags"><li>Python</li><li>JavaScript</li></ul></article>
+      <article class="card reveal"><span class="ico mono">&lt;/&gt;</span><h3>Web development</h3><ul class="tags"><li>Flask</li><li>Node.js</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></article>
+      <article class="card reveal"><span class="ico mono">DB</span><h3>Databases</h3><ul class="tags"><li>MySQL</li><li>Oracle SQL</li><li>SQLite</li><li>MongoDB</li></ul></article>
+      <article class="card reveal"><span class="ico mono">[::]</span><h3>Data analysis &amp; reporting</h3><ul class="tags"><li>SQL</li><li>Pandas</li><li>Microsoft Excel</li><li>Power BI</li></ul></article>
+      <article class="card reveal"><span class="ico mono">AI</span><h3>AI &amp; machine learning</h3><ul class="tags"><li>TF-IDF</li><li>Cosine Similarity</li><li>LSTM</li><li>DistilBERT</li><li>Vision Transformer</li><li>Whisper</li><li>Scikit-learn models</li></ul></article>
+      <article class="card reveal"><span class="ico mono">fx</span><h3>Tools &amp; frameworks</h3><ul class="tags"><li>Streamlit</li><li>Hugging Face</li><li>PyTorch</li><li>OpenCV</li><li>FFmpeg</li><li>Pillow</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="sec">
+  <div class="wrap">
+    <h2 class="reveal">Projects</h2>
+    <p class="reveal" style="margin:-.8rem 0 2rem">A mix of full-stack applications and data analysis work. See the code on <a class="link-g" href="https://github.com/Tejas2k4" target="_blank" rel="noopener">GitHub</a>.</p>
+    <div class="grid2">
+      <article class="card proj reveal"><span class="badge">Completed</span><h3>Smart Advertising Using Content-Based Filtering</h3>
+        <ul class="pts"><li>Web app to create, manage and schedule digital ad campaigns with audience targeting and performance tracking.</li><li>Recommends ads from user interests and interaction history using TF-IDF and Cosine Similarity.</li></ul>
+        <ul class="tags"><li>Python</li><li>Flask</li><li>SQLite</li><li>Machine Learning</li></ul></article>
+      <article class="card proj reveal"><span class="badge">Completed</span><h3>E-Commerce Sales &amp; Customer Behaviour Analysis</h3>
+        <ul class="pts"><li>Analysing transactions for revenue trends, top products, country-wise sales and average order value.</li><li>Studying repeat customers, recency and returns to support customer segmentation.</li></ul>
+        <ul class="tags"><li>SQL</li><li>Python</li><li>Excel</li><li>Power BI</li></ul></article>
+      <article class="card proj reveal"><span class="badge">Completed</span><h3>Supply Chain &amp; Inventory Analysis</h3>
+        <ul class="pts"><li>Looking at stock levels, fast- and slow-moving products, turnover and stockout risks.</li><li>Evaluating supplier performance and lead times to improve inventory planning.</li></ul>
+        <ul class="tags"><li>SQL</li><li>Python</li><li>Excel</li><li>Power BI</li></ul></article>
+      <article class="card proj reveal"><span class="badge">Completed</span><h3>Task Management System</h3>
+        <ul class="pts"><li>Web app to create, update, delete and organise tasks with status and due-date tracking.</li><li>Backend routes and database operations that support user workflows.</li></ul>
+        <ul class="tags"><li>Python</li><li>Flask</li><li>MySQL</li></ul></article>
+      <article class="card proj reveal"><span class="badge">Completed</span><h3>Student Record Management System</h3>
+        <ul class="pts"><li>Add, view, search, update and delete student records through a web interface.</li><li>Database-backed CRUD operations with input validation for accurate records.</li></ul>
+        <ul class="tags"><li>Python</li><li>Flask</li><li>MySQL</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="sec alt">
+  <div class="wrap narrow">
+    <h2 class="reveal">Experience</h2>
+    <div class="stack">
+      <div class="card tl reveal"><span class="mono">Jan 2026 – May 2026</span><h3>Data Science Intern</h3><p>Take It Smart (OPC) Pvt Ltd, Bengaluru</p>
+        <ul class="pts" style="margin-top:.8rem"><li>Used Python, SQL and Pandas for data preprocessing, manipulation and exploratory analysis.</li><li>Applied Logistic Regression, KNN, SVM, Decision Trees, Random Forest, K-Means and DBSCAN.</li><li>Built interactive apps with Streamlit and explored computer vision and multimodal AI with OpenCV and Hugging Face Transformers.</li></ul></div>
+      <div class="card tl reveal"><span class="mono">Ongoing</span><h3>Python Full Stack with Data Analytics Trainee</h3><p>QSpiders, Bengaluru</p>
+        <ul class="pts" style="margin-top:.8rem"><li>Training in Python, SQL, database fundamentals, web development and full-stack concepts.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="sec">
+  <div class="wrap two">
+    <div class="reveal"><h2>Education</h2>
+      <div class="stack">
+        <div class="card tl"><span class="mono">2026</span><h3>B.E. – Computer Science &amp; Engineering (AI &amp; ML)</h3><p>Global Academy of Technology, Bengaluru</p></div>
+        <div class="card tl"><span class="mono">2023</span><h3>Diploma – Computer Science &amp; Engineering</h3><p>RJS Polytechnic, Bengaluru</p></div>
+        <div class="card tl"><span class="mono">2020</span><h3>Class 10 (CBSE)</h3><p>Kendriya Vidyalaya NAL Campus, Bengaluru</p></div>
+      </div></div>
+    <div class="reveal"><h2>Certifications</h2>
+      <ul class="certs"><li>Programming Fundamentals using Python</li><li>Python Essentials 1</li><li>Oracle – Databases for Developers: Foundations</li><li>Introduction to Generative AI – Microsoft</li><li>SQL Associate – insiderOne University</li><li>Spreadsheet Analyst – insiderOne University</li><li>Data Analytics Associate – insiderOne University</li></ul></div>
+  </div>
+</section>
+
+<section id="contact" class="sec alt">
+  <div class="wrap"><div class="cta reveal">
+    <h2>Let’s work together</h2>
+    <p>I’m open to entry-level developer and analyst roles. Send me a message and I’ll reply soon.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:tejas.j2k4@gmail.com">Email me</a>
+      <a class="btn ghost" href="https://github.com/Tejas2k4" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/tejas-j-601834339" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="tel:+919110239808">+91 91102 39808</a>
+    </div>
+  </div></div>
+</section>
+</main>
+<footer class="foot"><p>© 2026 Tejas J · Bengaluru, India</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
